@@ -1,1 +1,1 @@
-Welcome to the JS-07-7zzang-Arcade wiki!
+![칠린지.png](attachment:35c12a90-5fbd-42b9-90af-11a10b96e30e:e1423fa1-58d9-43b4-96bd-540675c4f0b5.png)
