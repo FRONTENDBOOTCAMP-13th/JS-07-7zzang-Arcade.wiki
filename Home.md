@@ -11,15 +11,26 @@
 
 > [7ZZANG-ARCADE 바로가기](https://7zzang-arcade.netlify.app/) 
 
+***
+## 02 
+
+
+
 ---
-## 02 ✨ 팀원
+## 03 🧑‍💻 개발 개요
+
+- 팀명: 7lenge (7조 + Challenge)
+- 개발 기간: 2025.05.09 ~ 2025.05.23
+- 주요 내용:
+    - 바닐라 JS 기반의 웹 게임 플랫폼 제작 프로젝트로
+    - 총 4종의 미니게임과 오락실 스타일의 UI/UX를 구현했습니다.
 
 | 이름 | 역할                | 개발 참여                            | 이메일               | GitHub 링크                                   |
 |------|---------------------|----------------------------------------|----------------------|-----------------------------------------------|
-| 호정 | Team Leader / PM    | 🐤 출동! 동물특공대 게임 제작         | seehjl@gmail.com     | [github.com/jeong0403](https://github.com/jeong0403) |
-| 유빈 | PL (Project Leader) | 🔗 메인 페이지, 🛸 제7 우주 게임 제작 | dbqls1210@gmail.com  | [github.com/YouVin](https://github.com/YouVin)       |
-| 지수 | Content Designer    | 🍅 토마토 박스 게임 제작              | jisu11260@gmial.com  | [github.com/kimlog126](https://github.com/kimlog126) |
-| 동초 | Content Writer      | 🐾🔨 뿡뿡 두더지 게임 제작            | choyaam@naver.com    | [github.com/sua17](https://github.com/sua17)         |
+| 호정 | Team Leader / PM    | 🐤 출동! 동물특공대 게임 제작         | seehjl@gmail.com     | [jeong0403](https://github.com/jeong0403) |
+| 유빈 | PL (Project Leader) | 🔗 메인 페이지, 🛸 제7 우주 게임 제작 | dbqls1210@gmail.com  | [YouVin](https://github.com/YouVin)      |
+| 지수 | Content Designer    | 🍅 토마토 박스 게임 제작              | jisu11260@gmial.com  | [kimlog126](https://github.com/kimlog126) |
+| 동초 | Content Writer      | 🐾🔨 뿡뿡 두더지 게임 제작            | choyaam@naver.com    | [sua17](https://github.com/sua17)         |
 
 
 ---
