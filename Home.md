@@ -12,7 +12,7 @@
 > [7ZZANG-ARCADE 바로가기](https://7zzang-arcade.netlify.app/) 
 
 ***
-## 02 📆 작업 일정
+## 02 📆 개발 일정
 
 
 
