@@ -32,7 +32,7 @@
 ## 04  📘 개발 기록 안내
 
 팀 테이블, 트러블슈팅 등 프로젝트 전 과정을 기록한 아카이빙 문서가 포함되어 있습니다.,
-전체 기록은 [개발 기록] 및 하위 문서에서 열람 가능합니다.,https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki
+전체 기록은 [개발 기록] 에서 열람 가능합니다.,https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki
 
 ---
 
