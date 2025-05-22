@@ -9,6 +9,12 @@
 
 ## 02 팀원
 
-- 사진 없이 이름, 깃허브, 메일만
+| 이름     | 이메일                        | GitHub 링크                                |
+|----------|-------------------------------|---------------------------------------------|
+| 이호정   | seehjl@gmail.com              | [github.com/jeong0403](https://github.com/jeong0403)     |
+| 황유빈   | dbqls1210@gmail.com           | [github.com/YouVin](https://github.com/YouVin)           |
+| 배동초   | choyaam@naver.com             | [github.com/sua17](https://github.com/sua17)             |
+| 김지수   | jisu11260@gmial.com           | [github.com/kimlog126](https://github.com/kimlog126)     |
+
 
 ## 03 04 05 ... 사이드바 페이지 별 간단 소개 넣기
