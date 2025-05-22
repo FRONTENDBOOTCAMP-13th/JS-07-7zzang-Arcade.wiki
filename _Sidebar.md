@@ -30,7 +30,7 @@
 </details>
 
 ## 💾 개발 기록
-- 팀 테이블
+- [팀 테이블](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%ED%8C%80-%ED%85%8C%EC%9D%B4%EB%B8%94)
 - 트러블 슈팅
 - QA 보고서
 
