@@ -8,6 +8,7 @@
 
 > [7ZZANG-ARCADE 바로가기]() 
 
+---
 ## 02 팀원
 
 | 이름     | 이메일                        | GitHub 링크                                |
@@ -17,13 +18,20 @@
 | 배동초   | choyaam@naver.com             | [github.com/sua17](https://github.com/sua17)             |
 | 김지수   | jisu11260@gmial.com           | [github.com/kimlog126](https://github.com/kimlog126)     |
 
+---
 
 ## 03 협업 과정
 팀원 간 역할 분담과 워크플로우 정리
 
+---
+
 ## 04 개발 기록
 기능 개발 과정과 중간 진행 내용 기록
 
+---
+
 ## 04 회의록
 데일리 스크럼 및 스프린터 기록
+
+---
 
