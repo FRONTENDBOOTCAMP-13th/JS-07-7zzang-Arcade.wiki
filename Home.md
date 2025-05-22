@@ -1,4 +1,4 @@
-# 🕹️ 7짱 오락실 Wiki
+# 🕹️ 7zzang Arcade Wiki
 
 
 ## 01 소개
