@@ -65,4 +65,4 @@
 </div>
 </details>
 
-## 🌻프로젝트 회고
+## 🌻[프로젝트 회고](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
