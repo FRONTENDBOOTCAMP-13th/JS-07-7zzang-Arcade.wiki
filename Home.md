@@ -1,6 +1,8 @@
 # 🕹️ 7zzang Arcade Wiki
-<img src="https://github.com/user-attachments/assets/9eda06d7-73a6-47fb-911b-640378bb8f1d" width="500">
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/9eda06d7-73a6-47fb-911b-640378bb8f1d" width="500">
+</div>
 
 ## 01 🏃 소개
 
