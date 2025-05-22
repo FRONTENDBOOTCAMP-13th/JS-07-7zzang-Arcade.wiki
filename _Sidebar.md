@@ -1,7 +1,7 @@
 # 7zzang-oracksil 🕹️
 
 ## ✨ 프로젝트 소개
-- 프로젝트 개요
+- [프로젝트 개요](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 - 사용 설명서
 - 설치 가이드
 
