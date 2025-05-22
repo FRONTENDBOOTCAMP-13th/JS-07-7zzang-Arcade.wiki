@@ -4,7 +4,7 @@
 <img src="https://github.com/user-attachments/assets/9eda06d7-73a6-47fb-911b-640378bb8f1d" width="500">
 </div>
 
-## 01 🏃 소개
+## 01 ✨ 소개
 
 이 프로젝트는 **TypeScript, HTML, CSS**를 활용하여 다양한 클래식 아케이드 스타일의 미니게임을 구현하는 것을 목표로 합니다.  
 각 게임은 레트로 감성을 살리며, 단순하면서도 중독성 있는 플레이를 제공합니다. 
@@ -12,7 +12,7 @@
 > [7ZZANG-ARCADE 바로가기](https://7zzang-arcade.netlify.app/) 
 
 ***
-## 02 작업 일정
+## 02 📆 작업 일정
 
 
 
