@@ -52,7 +52,8 @@
 ## 04  📘 개발 과정 안내
 
 팀 테이블, 트러블 슈팅 등 프로젝트 전 과정을 기록한 아카이빙 문서가 포함되어 있습니다.
-전체 기록은 [개발 기록] 에서 열람 가능합니다.
+
+- [팀 테이블](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%ED%8C%80-%ED%85%8C%EC%9D%B4%EB%B8%94)
 
 ---
 
