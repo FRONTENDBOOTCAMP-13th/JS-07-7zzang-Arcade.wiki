@@ -49,7 +49,8 @@
 
 | 이름 | 역할                | 개발 참여                            | 이메일               | GitHub                                   |
 |------|---------------------|----------------------------------------|----------------------|-----------------------------------------------|
-| 호정 | Team Leader / PM    | 🐤 출동! 동물특공대 게임 제작         | seehjl@gmail.com     | [jeong0403](https://github.com/jeong0403) |
+| 호정 | Team Leader / PM    | 🐤 출동! 동물특공대 게임 제작         | seehjl@gmail.com     | <img alt="Static Badge" src="https://img.shields.io/badge/Github-black?style=flat-square&logo=Github&logoColor=white&link=https%3A%2F%2Fgithub.com%2Fjeong0403">
+ |
 | 유빈 | PL (Project Leader) | 🔗 메인 페이지, 🛸 제7 우주 게임 제작 | dbqls1210@gmail.com  | [YouVin](https://github.com/YouVin)      |
 | 지수 | Content Designer    | 🍅 토마토 박스 게임 제작              | jisu11260@gmial.com  | [kimlog126](https://github.com/kimlog126) |
 | 동초 | Content Writer      | 🐾🔨 뿡뿡 두더지 게임 제작            | choyaam@naver.com    | [sua17](https://github.com/sua17)         |
