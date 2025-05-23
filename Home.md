@@ -52,8 +52,7 @@
 | 호정 | Team Leader / PM    | 🐤 출동! 동물특공대 게임 제작         | seehjl@gmail.com     | [![Static Badge](https://img.shields.io/badge/jeong0403-black?style=flat-square&logo=Github&logoColor=white&link=https%3A%2F%2Fgithub.com%2Fjeong0403)](https://github.com/jeong0403) |
 | 유빈 | PL (Project Leader) | 🔗 메인 페이지, 🛸 제7 우주 게임 제작 | dbqls1210@gmail.com  | [![Static Badge](https://img.shields.io/badge/YouVin-black?style=flat-square&logo=Github&logoColor=white&link=https%3A%2F%2Fgithub.com%2FYouVin)](https://github.com/YouVin)      |
 | 지수 | Content Designer    | 🍅 토마토 박스 게임 제작              | jisu11260@gmial.com  | [![Static Badge](https://img.shields.io/badge/kimlog126-black?style=flat-square&logo=Github&logoColor=white&link=https%3A%2F%2Fgithub.com%2Fkimlog126)](https://github.com/kimlog126) |
-| 동초 | Content Writer      | 🐾🔨 뿡뿡 두더지 게임 제작            | choyaam@naver.com    | [![Static Badge](https://img.shields.io/badge/sua17-black?style=flat-square&logo=Github&logoColor=white&link=https%3A%2F%2Fgithub.com%2Fsua17)](https://github.com/sua17)
-         |
+| 동초 | Content Writer      | 🐾🔨 뿡뿡 두더지 게임 제작            | choyaam@naver.com    | [![Static Badge](https://img.shields.io/badge/sua17-black?style=flat-square&logo=Github&logoColor=white&link=https%3A%2F%2Fgithub.com%2Fsua17)](https://github.com/sua17)         |
 
 
 ---
