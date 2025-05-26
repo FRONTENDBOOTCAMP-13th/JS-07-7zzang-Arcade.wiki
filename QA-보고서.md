@@ -9,6 +9,7 @@
 ### 🚀 **[제7 우주 QA](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%9A%80-%EC%A0%9C7-%EC%9A%B0%EC%A3%BC-QA)**
 ### 🍅 **[토마토 박스 QA](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%8D%85-%ED%86%A0%EB%A7%88%ED%86%A0-%EB%B0%95%EC%8A%A4-QA)**
 ### 🛠️ **[뿡뿡 두더지 QA](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%9B%A0%EF%B8%8F-%EB%BF%A1%EB%BF%A1-%EB%91%90%EB%8D%94%EC%A7%80-QA)**
+### 🪢 **Main Page QA**
 
 ## 📄 **참고: QA 작성 기본 양식 (Template)**
 > ### 1️⃣ **기본 정보**
