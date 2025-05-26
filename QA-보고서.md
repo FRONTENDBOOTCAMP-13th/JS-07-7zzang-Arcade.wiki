@@ -6,7 +6,7 @@
 
 ## 🎮 **개별 QA 기록**
 ### 🐤 **[출동! 동물특공대 QA](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%90%A4-%EC%B6%9C%EB%8F%99!-%EB%8F%99%EB%AC%BC%ED%8A%B9%EA%B3%B5%EB%8C%80-QA)**
-### 🚀 **제7 우주 QA**
+### 🚀 **[제7 우주](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%9A%80-%EC%A0%9C7-%EC%9A%B0%EC%A3%BC-QA)**
 ### 🍅 **토마토 박스 QA**
 ### 🛠️ **뿡뿡 두더지 QA**
 
