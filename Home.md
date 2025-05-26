@@ -93,6 +93,7 @@
 
 - [팀 테이블](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%ED%8C%80-%ED%85%8C%EC%9D%B4%EB%B8%94)
 - [트러블 슈팅](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+- [QA 보고서](https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%A7%AA-QA-%EB%B3%B4%EA%B3%A0%EC%84%9C-(7ZZANG%E2%80%90ARCADE))
 
 ---
 
