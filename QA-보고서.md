@@ -5,7 +5,7 @@
 각 항목은 동일한 구조로 구성되며, 기능 구현 이후 수동 테스트 및 기능 검증을 기반으로 작성되었습니다.
 
 ## 🎮 **개별 QA 기록**
-### 🐤 **출동! 동물특공대 QA**
+### 🐤 **[출동! 동물특공대 QA]**(https://github.com/FRONTENDBOOTCAMP-13th/JS-07-7zzang-Arcade/wiki/%F0%9F%90%A4-%EC%B6%9C%EB%8F%99!-%EB%8F%99%EB%AC%BC%ED%8A%B9%EA%B3%B5%EB%8C%80-QA)
 ### 🚀 **제7 우주 QA**
 ### 🍅 **토마토 박스 QA**
 ### 🛠️ **뿡뿡 두더지 QA**
